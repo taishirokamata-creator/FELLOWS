@@ -1,5 +1,38 @@
 [
  {
+  "name": "阿部洸希",
+  "kind": "本人",
+  "gen": "人狼ルームGM（レジェンド）",
+  "desc": "人狼ルームGM／終身名誉GM。学園のア・バイバイの祖父にあたる。",
+  "events": [
+   "FELLOWS貸切誕生！",
+   "ハロウィン人狼（10月編）",
+   "シノの魂",
+   "FELLOWS学園の人狼（阿部おじ＆メイソンおじ襲来）",
+   "ラストクリスマスの逆襲 リメイク",
+   "This is history, this is history, right here, right now, this is history",
+   "ケヤグセカイ",
+   "ナカマセカイ",
+   "FELLOWS、ナメック星へ",
+   "replica／get back",
+   "銀河鉄道の夜 赤",
+   "銀河鉄道の夜 青",
+   "FELLOWS学園Z",
+   "怪獣",
+   "Simulation #100",
+   "バタフライ・エフェクト",
+   "FELLOWS外伝 ―Believe―",
+   "AOMORIの赤い実",
+   "FELLOWS SONIC 2026",
+   "meta"
+  ],
+  "n": 20,
+  "kin": [
+   "ア・バイバイ"
+  ],
+  "authored": true
+ },
+ {
   "name": "しの",
   "kind": "本人",
   "gen": "創始者／GM",
@@ -33,38 +66,6 @@
   "authored": true
  },
  {
-  "name": "阿部洸希",
-  "kind": "本人",
-  "gen": "人狼ルームGM（レジェンド）",
-  "desc": "人狼ルームGM／終身名誉GM。学園のア・バイバイの祖父にあたる。",
-  "events": [
-   "FELLOWS貸切誕生！",
-   "ハロウィン人狼（10月編）",
-   "シノの魂",
-   "FELLOWS学園の人狼（阿部おじ＆メイソンおじ襲来）",
-   "ラストクリスマスの逆襲 リメイク",
-   "This is history, this is history, right here, right now, this is history",
-   "ケヤグセカイ",
-   "ナカマセカイ",
-   "FELLOWS、ナメック星へ",
-   "replica／get back",
-   "銀河鉄道の夜 赤",
-   "銀河鉄道の夜 青",
-   "FELLOWS学園Z",
-   "怪獣",
-   "Simulation #100",
-   "バタフライ・エフェクト",
-   "FELLOWS外伝 ―Believe―",
-   "AOMORIの赤い実",
-   "FELLOWS SONIC 2026"
-  ],
-  "n": 19,
-  "kin": [
-   "ア・バイバイ"
-  ],
-  "authored": true
- },
- {
   "name": "ア・バイバイ",
   "kind": "キャラ",
   "gen": "学園の生徒",
@@ -92,6 +93,32 @@
    "阿部洸希"
   ],
   "authored": true
+ },
+ {
+  "name": "にゃんぽこ",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "FELLOWS貸切誕生！",
+   "ハロウィン人狼（10月編）",
+   "シノの魂",
+   "ケヤグセカイ",
+   "ナカマセカイ",
+   "銀河鉄道の夜 青",
+   "なぞの四人目の男",
+   "FELLOWS学園Z",
+   "怪獣",
+   "Simulation #100",
+   "バタフライ・エフェクト",
+   "FELLOWS外伝 ―Believe―",
+   "AOMORIの赤い実",
+   "FELLOWS SONIC 2026",
+   "meta"
+  ],
+  "n": 15,
+  "kin": [],
+  "authored": false
  },
  {
   "name": "脇脇脇男",
@@ -122,31 +149,6 @@
   "authored": true
  },
  {
-  "name": "にゃんぽこ",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "FELLOWS貸切誕生！",
-   "ハロウィン人狼（10月編）",
-   "シノの魂",
-   "ケヤグセカイ",
-   "ナカマセカイ",
-   "銀河鉄道の夜 青",
-   "なぞの四人目の男",
-   "FELLOWS学園Z",
-   "怪獣",
-   "Simulation #100",
-   "バタフライ・エフェクト",
-   "FELLOWS外伝 ―Believe―",
-   "AOMORIの赤い実",
-   "FELLOWS SONIC 2026"
-  ],
-  "n": 14,
-  "kin": [],
-  "authored": false
- },
- {
   "name": "ちゆっきー",
   "kind": "本人",
   "gen": "本人",
@@ -164,9 +166,10 @@
    "バタフライ・エフェクト",
    "FELLOWS外伝 ―Believe―",
    "AOMORIの赤い実",
-   "FELLOWS SONIC 2026"
+   "FELLOWS SONIC 2026",
+   "meta"
   ],
-  "n": 13,
+  "n": 14,
   "kin": [],
   "authored": false
  },
@@ -188,7 +191,106 @@
    "バタフライ・エフェクト",
    "FELLOWS外伝 ―Believe―",
    "AOMORIの赤い実",
-   "FELLOWS SONIC 2026"
+   "FELLOWS SONIC 2026",
+   "meta"
+  ],
+  "n": 14,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "マノ",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "FELLOWS貸切誕生！",
+   "ハロウィン人狼（10月編）",
+   "シノの魂",
+   "ケヤグセカイ",
+   "ナカマセカイ",
+   "replica／get back",
+   "銀河鉄道の夜 赤",
+   "なぞの四人目の男",
+   "FELLOWS学園Z",
+   "怪獣",
+   "FELLOWS外伝 ―Believe―",
+   "AOMORIの赤い実",
+   "FELLOWS SONIC 2026",
+   "meta"
+  ],
+  "n": 14,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "小梅",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "ハロウィン人狼（10月編）",
+   "シノの魂",
+   "ケヤグセカイ",
+   "ナカマセカイ",
+   "replica／get back",
+   "銀河鉄道の夜 赤",
+   "銀河鉄道の夜 青",
+   "なぞの四人目の男",
+   "FELLOWS学園Z",
+   "怪獣",
+   "バタフライ・エフェクト",
+   "FELLOWS外伝 ―Believe―",
+   "FELLOWS SONIC 2026",
+   "meta"
+  ],
+  "n": 14,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "うに",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "FELLOWS貸切誕生！",
+   "ハロウィン人狼（10月編）",
+   "シノの魂",
+   "ケヤグセカイ",
+   "ナカマセカイ",
+   "replica／get back",
+   "怪獣",
+   "Simulation #100",
+   "バタフライ・エフェクト",
+   "FELLOWS外伝 ―Believe―",
+   "AOMORIの赤い実",
+   "FELLOWS SONIC 2026",
+   "meta"
+  ],
+  "n": 13,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "イムラ",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "FELLOWS貸切誕生！",
+   "ハロウィン人狼（10月編）",
+   "シノの魂",
+   "ケヤグセカイ",
+   "ナカマセカイ",
+   "replica／get back",
+   "銀河鉄道の夜 赤",
+   "FELLOWS学園Z",
+   "怪獣",
+   "FELLOWS外伝 ―Believe―",
+   "AOMORIの赤い実",
+   "FELLOWS SONIC 2026",
+   "meta"
   ],
   "n": 13,
   "kin": [],
@@ -221,77 +323,6 @@
   "authored": true
  },
  {
-  "name": "マノ",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "FELLOWS貸切誕生！",
-   "ハロウィン人狼（10月編）",
-   "シノの魂",
-   "ケヤグセカイ",
-   "ナカマセカイ",
-   "replica／get back",
-   "銀河鉄道の夜 赤",
-   "なぞの四人目の男",
-   "FELLOWS学園Z",
-   "怪獣",
-   "FELLOWS外伝 ―Believe―",
-   "AOMORIの赤い実",
-   "FELLOWS SONIC 2026"
-  ],
-  "n": 13,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "小梅",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "ハロウィン人狼（10月編）",
-   "シノの魂",
-   "ケヤグセカイ",
-   "ナカマセカイ",
-   "replica／get back",
-   "銀河鉄道の夜 赤",
-   "銀河鉄道の夜 青",
-   "なぞの四人目の男",
-   "FELLOWS学園Z",
-   "怪獣",
-   "バタフライ・エフェクト",
-   "FELLOWS外伝 ―Believe―",
-   "FELLOWS SONIC 2026"
-  ],
-  "n": 13,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "うに",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "FELLOWS貸切誕生！",
-   "ハロウィン人狼（10月編）",
-   "シノの魂",
-   "ケヤグセカイ",
-   "ナカマセカイ",
-   "replica／get back",
-   "怪獣",
-   "Simulation #100",
-   "バタフライ・エフェクト",
-   "FELLOWS外伝 ―Believe―",
-   "AOMORIの赤い実",
-   "FELLOWS SONIC 2026"
-  ],
-  "n": 12,
-  "kin": [],
-  "authored": false
- },
- {
   "name": "にゃんぽ子",
   "kind": "キャラ",
   "gen": "学園長（2代目）",
@@ -318,27 +349,29 @@
   "authored": true
  },
  {
-  "name": "イムラ",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
+  "name": "アウトオブウメコ",
+  "kind": "キャラ",
+  "gen": "学園の生徒",
+  "desc": "小梅（本人）の子。ゼンイセカイ戦士の時間遡行によるバグでアウトオブウメコに。",
   "events": [
-   "FELLOWS貸切誕生！",
-   "ハロウィン人狼（10月編）",
-   "シノの魂",
-   "ケヤグセカイ",
-   "ナカマセカイ",
-   "replica／get back",
-   "銀河鉄道の夜 赤",
+   "FELLOWS学園の人狼（阿部おじ＆メイソンおじ襲来）",
+   "FELLOWS学園の人狼（クリスマス編）",
+   "FELLOWS学園新年会",
+   "ラストクリスマスの逆襲",
+   "フェロウズ、宇宙へ",
+   "NAOKI EMPIRE INVASION",
+   "失われた天下一武狼会 第四回の記憶",
+   "バレンタイン告白大作戦",
    "FELLOWS学園Z",
    "怪獣",
-   "FELLOWS外伝 ―Believe―",
-   "AOMORIの赤い実",
-   "FELLOWS SONIC 2026"
+   "バタフライ・エフェクト",
+   "meta"
   ],
   "n": 12,
-  "kin": [],
-  "authored": false
+  "kin": [
+   "小梅"
+  ],
+  "authored": true
  },
  {
   "name": "みのミュージック",
@@ -361,30 +394,6 @@
   "n": 11,
   "kin": [
    "マノ"
-  ],
-  "authored": true
- },
- {
-  "name": "アウトオブウメコ",
-  "kind": "キャラ",
-  "gen": "学園の生徒",
-  "desc": "小梅（本人）の子。ゼンイセカイ戦士の時間遡行によるバグでアウトオブウメコに。",
-  "events": [
-   "FELLOWS学園の人狼（阿部おじ＆メイソンおじ襲来）",
-   "FELLOWS学園の人狼（クリスマス編）",
-   "FELLOWS学園新年会",
-   "ラストクリスマスの逆襲",
-   "フェロウズ、宇宙へ",
-   "NAOKI EMPIRE INVASION",
-   "失われた天下一武狼会 第四回の記憶",
-   "バレンタイン告白大作戦",
-   "FELLOWS学園Z",
-   "怪獣",
-   "バタフライ・エフェクト"
-  ],
-  "n": 11,
-  "kin": [
-   "小梅"
   ],
   "authored": true
  },
@@ -413,6 +422,27 @@
   "authored": true
  },
  {
+  "name": "きむら",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "FELLOWS貸切誕生！",
+   "ナカマセカイ",
+   "銀河鉄道の夜 赤",
+   "銀河鉄道の夜 青",
+   "なぞの四人目の男",
+   "怪獣",
+   "バタフライ・エフェクト",
+   "FELLOWS外伝 ―Believe―",
+   "FELLOWS SONIC 2026",
+   "meta"
+  ],
+  "n": 10,
+  "kin": [],
+  "authored": false
+ },
+ {
   "name": "学園長しのぴ",
   "kind": "キャラ",
   "gen": "AI（学園長）",
@@ -436,26 +466,6 @@
    "ギャラガー"
   ],
   "authored": true
- },
- {
-  "name": "きむら",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "FELLOWS貸切誕生！",
-   "ナカマセカイ",
-   "銀河鉄道の夜 赤",
-   "銀河鉄道の夜 青",
-   "なぞの四人目の男",
-   "怪獣",
-   "バタフライ・エフェクト",
-   "FELLOWS外伝 ―Believe―",
-   "FELLOWS SONIC 2026"
-  ],
-  "n": 9,
-  "kin": [],
-  "authored": false
  },
  {
   "name": "まぐろ",
@@ -508,6 +518,74 @@
    "NEVER！NEVER！NEVER！",
    "FELLOWS、ナメック星へ",
    "バレンタイン告白大作戦"
+  ],
+  "n": 6,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "ひこにゃん",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "ハロウィン人狼（10月編）",
+   "ケヤグセカイ",
+   "ナカマセカイ",
+   "replica／get back",
+   "怪獣",
+   "meta"
+  ],
+  "n": 6,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "イトウ",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "FELLOWS貸切誕生！",
+   "ハロウィン人狼（10月編）",
+   "ナカマセカイ",
+   "FELLOWS学園Z",
+   "怪獣",
+   "meta"
+  ],
+  "n": 6,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "ジョン",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "銀河鉄道の夜 赤",
+   "銀河鉄道の夜 青",
+   "なぞの四人目の男",
+   "バタフライ・エフェクト",
+   "FELLOWS SONIC 2026",
+   "meta"
+  ],
+  "n": 6,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "ハマヤン",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "FELLOWS貸切誕生！",
+   "ハロウィン人狼（10月編）",
+   "シノの魂",
+   "銀河鉄道の夜 赤",
+   "怪獣",
+   "meta"
   ],
   "n": 6,
   "kin": [],
@@ -635,38 +713,6 @@
   "authored": false
  },
  {
-  "name": "ひこにゃん",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "ハロウィン人狼（10月編）",
-   "ケヤグセカイ",
-   "ナカマセカイ",
-   "replica／get back",
-   "怪獣"
-  ],
-  "n": 5,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "イトウ",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "FELLOWS貸切誕生！",
-   "ハロウィン人狼（10月編）",
-   "ナカマセカイ",
-   "FELLOWS学園Z",
-   "怪獣"
-  ],
-  "n": 5,
-  "kin": [],
-  "authored": false
- },
- {
   "name": "グッチー",
   "kind": "本人",
   "gen": "本人",
@@ -677,38 +723,6 @@
    "銀河鉄道の夜 青",
    "バタフライ・エフェクト",
    "AOMORIの赤い実"
-  ],
-  "n": 5,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "ジョン",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "銀河鉄道の夜 赤",
-   "銀河鉄道の夜 青",
-   "なぞの四人目の男",
-   "バタフライ・エフェクト",
-   "FELLOWS SONIC 2026"
-  ],
-  "n": 5,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "ハマヤン",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "FELLOWS貸切誕生！",
-   "ハロウィン人狼（10月編）",
-   "シノの魂",
-   "銀河鉄道の夜 赤",
-   "怪獣"
   ],
   "n": 5,
   "kin": [],
@@ -803,6 +817,21 @@
    "ハロウィン人狼（10月編）",
    "シノの魂",
    "ナカマセカイ"
+  ],
+  "n": 4,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "るい",
+  "kind": "本人",
+  "gen": "本人",
+  "desc": "",
+  "events": [
+   "ナカマセカイ",
+   "replica／get back",
+   "FELLOWS学園Z",
+   "meta"
   ],
   "n": 4,
   "kin": [],
@@ -956,20 +985,6 @@
   "authored": false
  },
  {
-  "name": "るい",
-  "kind": "本人",
-  "gen": "本人",
-  "desc": "",
-  "events": [
-   "ナカマセカイ",
-   "replica／get back",
-   "FELLOWS学園Z"
-  ],
-  "n": 3,
-  "kin": [],
-  "authored": false
- },
- {
   "name": "わたく",
   "kind": "本人",
   "gen": "本人",
@@ -1040,6 +1055,20 @@
   "authored": true
  },
  {
+  "name": "浦",
+  "kind": "本人",
+  "gen": "人狼ルームGM",
+  "desc": "人狼ルームのGM。『meta』ではトム役、ナカマセカイのGMなど。15人村の普及に尽力。",
+  "events": [
+   "ハロウィン人狼（10月編）",
+   "ナカマセカイ",
+   "meta"
+  ],
+  "n": 3,
+  "kin": [],
+  "authored": true
+ },
+ {
   "name": "裕三",
   "kind": "キャラ",
   "gen": "作中キャラ",
@@ -1050,6 +1079,19 @@
    "AOMORIの赤い実"
   ],
   "n": 3,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "G＆D",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
   "kin": [],
   "authored": false
  },
@@ -1077,6 +1119,19 @@
   "events": [
    "フェロウズ、月へ",
    "AOMORIの赤い実"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "しんご！",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
   ],
   "n": 2,
   "kin": [],
@@ -1116,6 +1171,19 @@
   "events": [
    "ラストクリスマスの逆襲",
    "NAOKI EMPIRE INVASION"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "ひこにゃ・・・",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
   ],
   "n": 2,
   "kin": [],
@@ -1189,6 +1257,32 @@
   "authored": false
  },
  {
+  "name": "アーダ・コーダ",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "イム・ステレオタイプ",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
   "name": "ガッツ石松",
   "kind": "キャラ",
   "gen": "作中キャラ",
@@ -1196,6 +1290,45 @@
   "events": [
    "オープン・ザ・アイズ",
    "失われた天下一武狼会 第四回の記憶"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "サヨナラなんかは言わせない",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "サーモン",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "シマチユヘイ",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
   ],
   "n": 2,
   "kin": [],
@@ -1228,6 +1361,19 @@
   "authored": true
  },
  {
+  "name": "ルイ1444444444世",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
   "name": "ルイ144世",
   "kind": "キャラ",
   "gen": "作中キャラ",
@@ -1235,6 +1381,32 @@
   "events": [
    "ラストクリスマスの逆襲",
    "失われた天下一武狼会 第四回の記憶"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "児玉",
+  "kind": "本人",
+  "gen": "人狼ルーム代表",
+  "desc": "実在の人狼ルーム代表・GM。『meta』では、2011年にトルコ旅の先で少年アーダ・コーダから『大天下一武狼会』のチラシを受け取り人狼ルームを創設した“FELLOWS世界の起源”として描かれ、アーダ・コーダ役でも特別出演した。",
+  "events": [
+   "This is history, this is history, right here, right now, this is history",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": true
+ },
+ {
+  "name": "山口",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
   ],
   "n": 2,
   "kin": [],
@@ -1267,17 +1439,56 @@
   "authored": false
  },
  {
-  "name": "浦",
-  "kind": "本人",
-  "gen": "人狼ルームGM",
-  "desc": "人狼ルームのGM。",
+  "name": "渋谷洋一",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
   "events": [
-   "ハロウィン人狼（10月編）",
-   "ナカマセカイ"
+   "怪獣",
+   "meta"
   ],
   "n": 2,
   "kin": [],
-  "authored": true
+  "authored": false
+ },
+ {
+  "name": "真真真中男",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "踊るにゃんぽこりん",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "阿久津マヤ",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "怪獣",
+   "meta"
+  ],
+  "n": 2,
+  "kin": [],
+  "authored": false
  },
  {
   "name": "％",
@@ -1331,24 +1542,24 @@
   "authored": true
  },
  {
-  "name": "G",
+  "name": "FELLOWS世界の神「John」",
   "kind": "キャラ",
   "gen": "作中キャラ",
   "desc": "",
   "events": [
-   "ラストクリスマスの逆襲"
+   "meta"
   ],
   "n": 1,
   "kin": [],
   "authored": false
  },
  {
-  "name": "G＆D",
+  "name": "G",
   "kind": "キャラ",
   "gen": "作中キャラ",
   "desc": "",
   "events": [
-   "怪獣"
+   "ラストクリスマスの逆襲"
   ],
   "n": 1,
   "kin": [],
@@ -1607,18 +1818,6 @@
   "authored": false
  },
  {
-  "name": "しんご！",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
   "name": "すいか",
   "kind": "キャラ",
   "gen": "作中キャラ",
@@ -1711,18 +1910,6 @@
   "desc": "",
   "events": [
    "FELLOWS学園の人狼（阿部おじ＆メイソンおじ襲来）"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "ひこにゃ・・・",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
   ],
   "n": 1,
   "kin": [],
@@ -1851,6 +2038,18 @@
   "authored": false
  },
  {
+  "name": "アイちゃん",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "meta"
+  ],
+  "n": 1,
+  "kin": [],
+  "authored": false
+ },
+ {
   "name": "アックマン",
   "kind": "キャラ",
   "gen": "作中キャラ",
@@ -1899,18 +2098,6 @@
   "authored": false
  },
  {
-  "name": "アーダ・コーダ",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
   "name": "イギー",
   "kind": "キャラ",
   "gen": "作中キャラ",
@@ -1941,18 +2128,6 @@
   "desc": "",
   "events": [
    "FELLOWS学園Z"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "イム・ステレオタイプ",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
   ],
   "n": 1,
   "kin": [],
@@ -2025,42 +2200,6 @@
   "desc": "",
   "events": [
    "Simulation #100"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "サヨナラなんかは言わせない",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "サーモン",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "シマチユヘイ",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
   ],
   "n": 1,
   "kin": [],
@@ -2205,6 +2344,18 @@
   "desc": "",
   "events": [
    "FELLOWS、ナメック星へ"
+  ],
+  "n": 1,
+  "kin": [],
+  "authored": false
+ },
+ {
+  "name": "トム",
+  "kind": "キャラ",
+  "gen": "作中キャラ",
+  "desc": "",
+  "events": [
+   "meta"
   ],
   "n": 1,
   "kin": [],
@@ -2453,18 +2604,6 @@
   "authored": false
  },
  {
-  "name": "ルイ1444444444世",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
   "name": "ルイ1444世",
   "kind": "キャラ",
   "gen": "作中キャラ",
@@ -2537,18 +2676,6 @@
   "authored": false
  },
  {
-  "name": "児玉",
-  "kind": "本人",
-  "gen": "人狼ルームGM",
-  "desc": "人狼ルームのGM。",
-  "events": [
-   "This is history, this is history, right here, right now, this is history"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": true
- },
- {
   "name": "占いジジ",
   "kind": "キャラ",
   "gen": "作中キャラ",
@@ -2591,18 +2718,6 @@
   "desc": "",
   "events": [
    "FELLOWS学園Z"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "山口",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
   ],
   "n": 1,
   "kin": [],
@@ -2681,36 +2796,12 @@
   "authored": false
  },
  {
-  "name": "渋谷洋一",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
   "name": "真由美",
   "kind": "キャラ",
   "gen": "作中キャラ",
   "desc": "",
   "events": [
    "NAOKI EMPIRE INVASION"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "真真真中男",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
   ],
   "n": 1,
   "kin": [],
@@ -2747,30 +2838,6 @@
   "desc": "",
   "events": [
    "FELLOWS学園新年会"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "踊るにゃんぽこりん",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
-  ],
-  "n": 1,
-  "kin": [],
-  "authored": false
- },
- {
-  "name": "阿久津マヤ",
-  "kind": "キャラ",
-  "gen": "作中キャラ",
-  "desc": "",
-  "events": [
-   "怪獣"
   ],
   "n": 1,
   "kin": [],

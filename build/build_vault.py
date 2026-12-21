@@ -38,6 +38,7 @@ SHORT = {
  "tenka4":"失われた天下一武狼会 第四回の記憶",
  "sim100":"Simulation #100","kronos":"バタフライ・エフェクト","believe":"FELLOWS外伝 ―Believe―",
  "aomori-red":"AOMORIの赤い実","sonic":"FELLOWS SONIC 2026","expo2026":"FELLOWS EXPO 2026 AOMORI",
+ "meta":"meta",
 }
 CONNECT = {
  "story-sep":["keyagu"], "story-oct":["story-sep"], "shino":["future","space","naoki"],
@@ -52,11 +53,12 @@ CONNECT = {
  "sim100":["shino"], "kronos":["nameku","future"], "believe":["story-sep"],
  "aomori-red":["sonic","expo2026","ginga-blue","future"], "sonic":["aomori-red","expo2026"],
  "expo2026":["aomori-red","sonic","ginga-blue","keyagu"],
+ "meta":["kaiju","nakama"],
 }
 # 作中年表/HOMEで公演を並べる順（新規は末尾に）
 STORY_ORDER = ["story-sep","story-oct","nakama","sim100","shino","meison","xmas","special","openeyes",
  "lastxmas","lastxmas-remake","never","space","naoki","moon","future","nameku","kronos",
- "getback","fourth","ginga-red","ginga-blue","tenka4","valentine","gakuenz","kaiju","thishistory","keyagu","believe",
+ "getback","fourth","ginga-red","ginga-blue","tenka4","valentine","gakuenz","kaiju","meta","thishistory","keyagu","believe",
  "sonic","aomori-red","expo2026"]
 ev_by_id = {e["id"]: e for e in db["events"]}
 
@@ -91,12 +93,12 @@ CHARS = {
    "desc":"人狼ルームのGM。『なぞの四人目の男』の占いジジ役、銀河鉄道の案内人など進行役でよく登場。"},
  "富山貴記":{"kind":"本人","gen":"人狼ルームGM","aliases":["富山貴記","富山","とみー"],"kin":[],
    "desc":"人狼ルームのGM（とみー）。"},
- "浦":{"kind":"本人","gen":"人狼ルームGM","aliases":["浦"],"kin":[],
-   "desc":"人狼ルームのGM。"},
+ "浦":{"kind":"本人","gen":"人狼ルームGM","aliases":["浦宏平","浦"],"kin":[],
+   "desc":"人狼ルームのGM。『meta』ではトム役、ナカマセカイのGMなど。15人村の普及に尽力。"},
  "仲田":{"kind":"本人","gen":"人狼ルームGM","aliases":["仲田"],"kin":[],
    "desc":"人狼ルームのGM。"},
- "児玉":{"kind":"本人","gen":"人狼ルームGM","aliases":["児玉"],"kin":[],
-   "desc":"人狼ルームのGM。"},
+ "児玉":{"kind":"本人","gen":"人狼ルーム代表","aliases":["児玉健","児玉"],"kin":[],
+   "desc":"実在の人狼ルーム代表・GM。『meta』では、2011年にトルコ旅の先で少年アーダ・コーダから『大天下一武狼会』のチラシを受け取り人狼ルームを創設した“FELLOWS世界の起源”として描かれ、アーダ・コーダ役でも特別出演した。"},
  "アリサ":{"kind":"本人","gen":"人狼ルームGM","aliases":["アリサ"],"kin":["亜理紗は大変なものを盗んでいきました"],
    "desc":"人狼ルームのGM。作中キャラ『亜理紗は大変なものを盗んでいきました』を演じた本人。"},
  "なおき":{"kind":"本人","gen":"人狼ルームGM","aliases":["なおき"],"kin":["NAOKI"],
@@ -430,7 +432,7 @@ EV_IU_NUM = {  # iu_dateが非数値/枠組み表記の公演の作中年を補�
  "story-sep":2023, "story-oct":1978, "getback":2024, "nakama":2024,
  "fourth":2026, "ginga-red":2026, "ginga-blue":2026, "keyagu":5524,
  "kaiju":2200, "sim100":2033, "kronos":2076, "believe":2025, "nameku":2076,
- "aomori-red":2076, "sonic":2026, "expo2026":2026,
+ "aomori-red":2076, "sonic":2026, "expo2026":2026, "meta":2200,
 }
 EV_SKIP = set()  # 総称シリーズは線表から除外
 def _ev_num(e):
